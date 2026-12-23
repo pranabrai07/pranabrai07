@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Pranab Rai 👋
 
-<!--
-**pranabrai07/pranabrai07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### M.Tech Computer Science Student | Machine Learning & AI Researcher
 
-Here are some ideas to get you started:
+I am a Computer Science postgraduate interested in developing intelligent, reliable and explainable machine learning systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔬 Research Interests
+
+- Machine Learning and Deep Learning
+- Explainable Artificial Intelligence (XAI)
+- IoT Network Security
+- Intrusion Detection Systems
+- Resource-Aware AI
+- Cross-Domain Model Evaluation
+
+### 💻 Technical Skills
+
+- **Languages:** Python, C++, Java, SQL
+- **ML/DL:** PyTorch, TensorFlow, Scikit-learn
+- **Data Science:** NumPy, Pandas, Matplotlib
+- **Tools:** Git, GitHub, Jupyter Notebook, Google Colab
+- **Other:** Flask, FastAPI, Solidity, Web3.py
+
+### 🚀 Featured Research & Projects
+
+- RA-XIDS — Resource-Aware Explainable Intrusion Detection System (in progress)
+- Cross-Domain Explainability for IoT Intrusion Detection (in progress)
+- Hierarchical IoT Intrusion Detection
+- CNN-Based Elephant Detection
+- Blockchain-Based Decentralized Application
+
+### 🎯 Current Focus
+
+Developing reliable and explainable machine learning frameworks for cybersecurity applications.
+
+### 🤝 Connect With Me
+
+- GitHub: @pranabrai07
+
+
