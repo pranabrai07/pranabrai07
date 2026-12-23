@@ -36,5 +36,7 @@ Developing reliable and explainable machine learning frameworks for cybersecurit
 ### 🤝 Connect With Me
 
 - GitHub: @pranabrai07
+- Email: pranabrai07@gmail.com
+- Linkedin: https://www.linkedin.com/in/pranab-rai-3b8aab2a0?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 
